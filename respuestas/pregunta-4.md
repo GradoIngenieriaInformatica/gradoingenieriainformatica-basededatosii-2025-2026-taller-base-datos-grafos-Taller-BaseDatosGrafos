@@ -1,0 +1,1 @@
+MATCH (u:Universidad)<-[:ESTUDIO_EN]-(p:Persona) RETURN u.nombre, count(p)
